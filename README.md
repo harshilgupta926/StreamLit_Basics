@@ -1,7 +1,4 @@
-Here is a clean, professional `README.md` you can directly copy and paste into your GitHub repository:
-
-```markdown
-# Streamlit Basics 🚀
+# Smart Summarizer 🚀
 
 This repository contains the basics of **Streamlit**, a powerful Python framework used to create interactive web applications quickly and easily. The project focuses on understanding Streamlit components, layouts, widgets, and how to build simple data-driven applications.
 
@@ -29,7 +26,7 @@ It is widely used for:
 
 Streamlit-Basics/
 │
-├── app.py                 # Main Streamlit application
+├── streamlit_summary.py   # Main Streamlit application
 ├── requirements.txt       # Required Python libraries
 └── README.md              # Project documentation
 
@@ -94,12 +91,3 @@ Through this repository, I learned:
 ## 👨‍💻 Author
 
 **Harshil Gupta**
-
-GitHub: [https://github.com/your-username](https://github.com/your-username)
-
-## ⭐ Support
-
-If you find this repository helpful, consider giving it a star ⭐
-
-
-```
